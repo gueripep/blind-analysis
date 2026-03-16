@@ -1,0 +1,21 @@
+Metadata-Version: 2.4
+Name: blind-analysis
+Version: 0.1.0
+Summary: A standalone library for blind qualitative analysis of financial reports
+Requires-Python: >=3.9
+Description-Content-Type: text/markdown
+Requires-Dist: pydantic>=2.0
+Requires-Dist: google-genai>=0.1.0
+
+# Blind Analysis Library
+
+A standalone library for performing "blind" qualitative extractions and evaluations of business logic from financial reports.
+
+## Features
+- **Blind ExtractionAgent**: Strips identifying information while preserving strategic context.
+- **Blind EvaluationAgent**: Applies strategic frameworks (Porter's 5 Forces, 7 Powers) to anonymized profiles.
+
+## Installation
+```bash
+pip install -e .
+```
